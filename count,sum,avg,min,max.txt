@@ -1,0 +1,15 @@
+SELECT COUNT(order_status) as Gulsenem
+FROM sales.orders
+WHERE order_status=4
+SELECT Sum(order_status)
+FROM sales.orders
+WHERE order_status=3
+SELECT AVG(order_status)
+FROM sales.orders
+WHERE order_status=3
+SELECT Sum(quantity) as miktar_toplami
+FROM production.stocks
+SELECT MAX(discount) as en_pahali
+FROM sales.order_items
+SELECT Min(discount) as en_ucuz 
+FROM sales.order_items
